@@ -30,6 +30,10 @@ authors:
 affiliations:
 - name: International Monetary Fund
   index: 1
+reviewers:
+  - github: FATelarico
+    name: Fabio Ashtar Telarico
+    orcid: 0000-0002-8740-7078
 ---
 
 # Summary
