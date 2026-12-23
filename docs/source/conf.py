@@ -7,9 +7,9 @@
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
 project = "macroframe-forecast"
-copyright = "2024-2025, IMF"
+copyright = "2024-2026, IMF"
 author = "Ando Sakai, Shuvam Das, Sultan Orazbayev"
-release = "0.1.5"
+release = "1.0.0"
 
 
 # -- General configuration ---------------------------------------------------
