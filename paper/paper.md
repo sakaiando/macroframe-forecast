@@ -34,6 +34,9 @@ reviewers:
   - github: FATelarico
     name: Fabio Ashtar Telarico
     orcid: 0000-0002-8740-7078
+  - github: kaninsin
+    name: Kweku Acquah Ninsin
+    orcid: 0009-0007-7916-3011
 ---
 
 # Summary
