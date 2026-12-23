@@ -155,6 +155,6 @@ Generative AI tools (Microsoft Copilot, GitHub Copilot) were used to assist the 
 
 # Acknowledgements
 
-We thank the editor and referees for the feedback, and Mingmei Xiao, Yuki Sato, and Doga Bilgin for their earlier contributions.
+We thank the editor and referees for the useful comments, and Mingmei Xiao, Yuki Sato, and Doga Bilgin for their earlier contributions.
 
 # References
